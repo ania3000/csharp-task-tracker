@@ -4,7 +4,7 @@ A small command-line task tracker built with C# and .NET. Tasks are saved as JSO
 
 ## Requirements
 
-- [.NET 11 SDK](https://dotnet.microsoft.com/download) or later
+- [.NET 10 SDK](https://dotnet.microsoft.com/download) or later
 
 ## Run it
 
